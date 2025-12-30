@@ -1,0 +1,14 @@
+1. INVENTARIO FINAL ORDENADO POR SKU
+MOUSE-GAMER | stock: 10 | costo_prom: 280.0
+RAM-16GB | stock: 21 | costo_prom: 626.19
+SSD-1TB | stock: 10 | costo_prom: 1161.54
+TECLADO-MEC | stock: 4 | costo_prom: 700.0
+
+2. RESUMEN FINANCIERO
+Ingresos totales: 10298.0
+Costo total: 7484.62
+Utilidad total: 2813.38
+
+3. ERRORES
+Índice 2: Stock insuficiente para la venta -> {'tipo': 'venta', 'sku': 'MOUSE-GAMER', 'cantidad': 12, 'precio_unitario': 399.0}
+Índice 7: Stock insuficiente para la venta -> {'tipo': 'venta', 'sku': 'RAM-16GB', 'cantidad': 30, 'precio_unitario': 900.0}
